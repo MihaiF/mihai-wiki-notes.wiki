@@ -9,3 +9,8 @@ Intuitively, for me, entropy is a measure of heat loss and dissipation, that is 
 From https://www.job-stiftung.de/pdf/skripte/Physical_Chemistry/chapter_2.pdf
 
 "_Why is the subject of entropy avoided when it is actually something rather simple? It is just what is considered heat in everyday life! Generally stated, it is what is added to a pot of soup to heat it and that which hot coffee loses when it cools down in a cup. It is what is produced in a hot plate, a microwave oven, and an oil heater. Entropy is also what is transported in hot water and distributed by a radiator. It is what is conserved by the insulating walls of a room and by the wool clothing worn by the body. Unfortunately, the name „heat“ was given to another quantity which robbed S of its natural meaning, making S an abstract concept that is difficult to understand and deal with._"
+
+"_Entropy can be understood as a weightless entity that can flow and is contained in everything to one extent or another. It is a substance-like characteristic of a body, meaning that it is spatially distributed and can essentially be treated as a „substance.“ It can be distributed in matter, it can accumulate, and it can be enclosed. Entropy can also be pumped, squeezed or transferred out of one object and into another one. In this respect, it is comparable to energy, momentum or electric charge._"
+
+"_The amount of entropy an object contains depends upon its state. Identical objects in the same state contain identical amounts of entropy. The entropy contained in an object that is composed of pieces, is the sum of the entropies of its parts. This is a result of the substance-like character
+of this quantity. In summary, it might be said that entropy is a substance-like (or extensive) state variable._"
