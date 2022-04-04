@@ -14,4 +14,5 @@ From https://www.job-stiftung.de/pdf/skripte/Physical_Chemistry/chapter_2.pdf
 
 "_The amount of entropy an object contains depends upon its state. Identical objects in the same state contain identical amounts of entropy. The entropy contained in an object that is composed of pieces, is the sum of the entropies of its parts. This is a result of the substance-like character
 of this quantity. In summary, it might be said that entropy is a substance-like (or extensive) state variable._"
+
 "_For a thermally isolated system entropy always increases for irreversible processes. It remains, however, constant for reversible processes._"
